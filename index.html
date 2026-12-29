@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>3 calls com a Vesto</title>
+<meta name="claude:search" content="Página de venda de uma consultoria de três chamadas de vídeo para lojas e marcas de moda: posicionamento, comercial e tráfego. Tem vídeo no topo, exemplos de perfil e de conversa, preço numa etiqueta de papel e perguntas frequentes. Visual de cetim verde escuro com linha de costura dourada.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#04130c">
+<meta name="description" content="3 chamadas de vídeo em cima da tua loja: perfil, atendimento e anúncio, nessa ordem.">
+<meta property="og:title" content="Antes de pagar alguém pra anunciar, vê isso aqui">
+<meta property="og:description" content="3 chamadas de vídeo em cima da tua loja: perfil, atendimento e anúncio, nessa ordem.">
+<!-- ao publicar, trocar pelo endereço completo: https://SEU-DOMINIO/og.jpg -->
+<meta property="og:image" content="og.jpg">
+<meta property="og:type" content="website">
+<script>
+/* ============ PREENCHER AQUI ============ */
+const VESTO = {
+  LINK_BOTAO: "https://wa.me/5545999061907?text=Quero%20garantir%20minha%20vaga%20na%20consultoria%20com%20os%20B%C3%94NUS!",
+  VIDEO_MP4:  "vsl.mp4",   // ex.: "vsl.mp4" (arquivo na mesma pasta)
+  CAPA:       "img/vsl-capa.webp", // aparece enquanto o vídeo carrega
+  VIDEO_EMBED:"",   // ou o link de incorporação (Panda, YouTube, Vimeo). Usa um OU outro
+  FOTO_LEO:   "",   // ex.: "leo.jpg" (vertical). Vazio = a seção aparece sem foto
+  PIXEL_ID:   "2283490315565031"    // só dispara PageView
+};
+/* ======================================== */
+if (VESTO.PIXEL_ID) {
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', VESTO.PIXEL_ID); fbq('track', 'PageView');
+}
+</script>
+<link rel="preload" as="image" href="img/abre_m.webp" media="(max-width:859px)" fetchpriority="high">
+<link rel="preload" as="image" href="img/abre_d.webp" media="(min-width:860px)" fetchpriority="high">
+<style>
+@font-face{font-family:Lora;font-style:normal;font-weight:400 700;font-display:swap;src:url(fontes/lora.woff2) format("woff2")}
+@font-face{font-family:Lora;font-style:italic;font-weight:400 700;font-display:swap;src:url(fontes/lora-italico.woff2) format("woff2")}
+@font-face{font-family:"Instrument Sans";font-weight:400 700;font-display:swap;src:url(fontes/instrument-sans.woff2) format("woff2")}
+:root{--mata:#0a2618;--noite:#04130c;--papel:#ece7db;--creme:#efeadd;--ouro:#dcae4e;--ouroesc:#6f5a17;--musgo:#3a4d41;--nevoa:#b7c5ba;
+--sai:cubic-bezier(.23,1,.32,1);--pouso:cubic-bezier(.16,1,.3,1);
+--p:17px;--m:21px;--h:34px;--g:44px}
+@media(min-width:860px){:root{--p:18px;--m:24px;--h:56px;--g:80px}}
+*,*::before,*::after{box-sizing:border-box}*{min-width:0}
+html{color-scheme:dark;overflow-x:clip;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--mata);color:var(--creme);font:var(--p)/1.58 "Instrument Sans",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ul,ol,figure{margin:0;padding:0}ul,ol{list-style:none}
+h1,h2{font-weight:700;letter-spacing:-.028em;line-height:1.06;text-wrap:balance;font-size:var(--h)}
+h1 em,h2 em{font:italic 400 1.2em/1.02 Lora,Georgia,serif;letter-spacing:-.025em;color:var(--ouro);display:block}
+p,li{text-wrap:pretty}
+img{display:block;max-width:100%}
+.w{max-width:1160px;margin-inline:auto;padding-inline:22px;position:relative}
+.nev{color:var(--nevoa)}
+.pto{position:absolute;width:12px;background:url(img/ponto.webp) center top/12px 44px repeat-y;pointer-events:none}
+.marca{font:500 25px/1 Lora,serif;letter-spacing:.05em;color:var(--ouro)}.marca small{font-size:.5em}
+.bt{display:flex;align-items:center;justify-content:center;min-height:60px;padding:14px 28px;border-radius:3px;background:linear-gradient(180deg,#efcf86,#dcae4e 60%,#cf9f3f);box-shadow:inset 0 1px 0 #fff3c9aa,inset 0 -1px 0 #7a551588,0 2px 5px #0007,0 16px 30px -10px #0009;color:#0a2618;font-weight:700;font-size:19px;text-decoration:none;text-align:center;touch-action:manipulation;-webkit-tap-highlight-color:transparent;transition:transform .16s var(--sai),filter .15s ease}
+.bt:active{transform:scale(.97)}
+@media(hover:hover) and (pointer:fine){.bt:hover{filter:brightness(1.06)}}
+.sob{font-size:15px;color:var(--nevoa);margin-top:14px}
+.graos{background:url(img/grao.webp),linear-gradient(170deg,#f0ebdf,#e6e0d1);color:var(--mata)}
+:focus-visible{outline:3px solid #fff;outline-offset:3px;border-radius:3px}.graos :focus-visible{outline-color:var(--mata)}
+::selection{background:#dcae4e;color:#0a2618}
+</style>
+</head>
+<body>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=2283490315565031&ev=PageView&noscript=1"></noscript>
+
+<style>
+.hero{position:relative;overflow:hidden;background:#021a10;padding:22px 0 52px;isolation:isolate}
+.hero>picture{position:absolute;inset:0 0 auto;z-index:-2}
+.hero>picture img{width:100%;height:auto;transform-origin:80% 0}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#021a1099 0,#021a10b0 230px,#021a1000 420px),linear-gradient(180deg,#021a1000 330px,#021a10 560px)}
+.hero h1{margin-top:16px;font-size:clamp(29px,8.3vw,36px);text-shadow:0 1px 18px #021a10}
+.hero .oq{margin-top:12px;line-height:1.42;color:#d8e0d6;max-width:30em}
+.hero .v{margin:18px -22px 0 30px;position:relative}
+.hero .pto{left:-30px;top:-8px;bottom:-1400px}
+.hero .c{position:relative;z-index:1;margin-top:20px;padding-left:30px}
+.hero .lead{margin-top:22px;padding-left:30px}.hero .lead strong{color:var(--creme);font-weight:600}
+.video{position:relative;display:block;width:100%;aspect-ratio:1/.84;padding:0;border:0;border-radius:3px 0 0 3px;overflow:hidden;background:var(--noite);color:inherit;font:inherit;text-align:left;cursor:pointer;box-shadow:0 2px 5px #0008,0 30px 50px -14px #000c}
+.video.on{aspect-ratio:4/5}
+.video::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px #ffffff1c;pointer-events:none}
+.video>img,.video video,.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover}
+.video .cap{position:absolute;inset:auto 0 0;padding:90px 22px 24px;font-weight:700;font-size:clamp(23px,6.6vw,30px);line-height:1.1;letter-spacing:-.02em;background:linear-gradient(0deg,#02130b 30%,#02130b00)}
+.video .cap em{display:block;font:italic 400 1.1em/1.15 Lora,serif;letter-spacing:-.03em;color:var(--ouro);white-space:nowrap}
+.video .cap b{display:block;text-wrap:balance}
+.video .play{position:absolute;left:50%;top:47%;width:76px;height:76px;margin:-38px;border-radius:50%;background:radial-gradient(circle at 35% 25%,#fffdf6,#ddd5c1);display:grid;place-items:center;box-shadow:0 2px 5px #0008,0 18px 30px -6px #000b,inset 0 -2px 3px #a99c7c88;transition:transform .16s var(--sai)}
+.video:active .play{transform:scale(.94)}
+.video .play svg{width:25px;margin-left:5px}
+.video .cap small{display:block;font-weight:400;font-size:15px;letter-spacing:0;color:var(--nevoa);margin-top:8px;line-height:1.3}
+@media(max-width:859px){.video .cap{padding:60px 20px 16px;background:linear-gradient(0deg,#02130b 52%,#02130b00);font-size:clamp(20px,5.8vw,25px)}.video .play{top:40%;width:66px;height:66px;margin:-33px}.video>img{object-position:50% 12%}}
+@media(min-width:860px){
+ .hero{padding:40px 0 120px}.hero>picture{inset:0}.hero>picture img{height:100%;object-fit:cover}
+ .hero::before{background:linear-gradient(90deg,#021a10d9 0,#021a10a6 42%,#021a1000 66%),linear-gradient(0deg,#021a10,#021a1000 26%)}
+ .hero .g{display:grid;grid-template-columns:minmax(0,1.18fr) minmax(0,.82fr);grid-template-rows:auto auto auto 1fr;column-gap:72px;margin-top:40px}
+ .hero h1{font-size:clamp(48px,5.1vw,68px);margin-top:14px}.hero .v{grid-column:2;grid-row:1/5;margin:0}.hero .oq{grid-column:1;grid-row:2;margin-top:26px;font-size:21px}.hero .lead{padding:0;margin-top:10px;max-width:33em;grid-row:3;grid-column:1}.hero .c{padding:0;margin-top:34px;max-width:400px;grid-row:4;grid-column:1}
+ .hero .pto{display:none}.video{border-radius:3px;aspect-ratio:4/5}
+}
+</style>
+<header class="hero">
+  <picture><source media="(min-width:860px)" srcset="img/abre_d.webp" width="1800" height="1012"><img src="img/abre_m.webp" alt="" width="900" height="1300" fetchpriority="high"></picture>
+  <div class="w">
+    <div class="marca">VESTO<small>co.</small></div>
+    <div class="g">
+      <h1>Antes de pagar alguém pra anunciar, deixa <em>a tua loja pronta pra vender.</em></h1>
+      <p class="oq">3 chamadas de vídeo (calls) com o Leo, fundador da Vesto, pra arrumar a tua loja.</p>
+      <div class="v"><i class="pto"></i><button class="video" id="video" type="button" aria-label="Assistir ao vídeo">
+        <img src="img/capa.webp" alt="" width="1080" height="1350">
+        <span class="cap"><b>Achou caro contratar uma agência?</b> <em>Talvez tenha sido sorte.</em><small id="som">Assiste com som, pouco mais de 3 minutos</small></span>
+        <span class="play"><svg viewBox="0 0 30 34" aria-hidden="true"><path d="M2.5 1.2 28 15.6a1.6 1.6 0 0 1 0 2.8L2.5 32.8A1.6 1.6 0 0 1 0 31.4V2.6A1.6 1.6 0 0 1 2.5 1.2z" fill="#0a2618"/></svg></span>
+      </button></div>
+      <div class="c"><a class="bt" data-cta href="https://wa.me/5545999061907?text=Quero%20garantir%20minha%20vaga%20na%20consultoria%20com%20os%20B%C3%94NUS!">Quero minhas 3 calls</a>
+        <p class="sob">R$&nbsp;497 com 3 bônus. Pix ou 3x sem juros.</p></div>
+      <p class="lead nev">Uma <strong>CONSULTORIA INDIVIDUAL</strong>, com a tua loja aberta na tela. Primeiro o perfil, depois a venda no WhatsApp e só então o anúncio.</p>
+    </div>
+  </div>
+</header>
+
+<style>
+.hist{padding:84px 0 72px;position:relative;overflow:hidden}
+.queda{margin-top:44px;padding-left:52px;position:relative}
+.queda li{padding-bottom:30px;font-size:var(--m);line-height:1.3;font-weight:600;letter-spacing:-.012em}
+.queda li span{display:block;font-weight:400;font-size:var(--p);letter-spacing:0;color:var(--nevoa);margin-top:4px;line-height:1.5}
+.queda li:nth-child(2){opacity:.94}.queda li:nth-child(3){opacity:.86}
+.queda .pto{left:0;top:4px;bottom:250px}
+.queda .fio{position:absolute;left:-32px;bottom:-2px;width:158px;height:253px;object-fit:cover;object-position:0 0}
+.queda li.fim{padding:14px 0 0;font-size:var(--g);line-height:1.02;font-weight:700;letter-spacing:-.03em;padding-left:36px;padding-bottom:0;min-height:236px}
+.queda li.fim i{font:italic 400 1.16em/1 Lora,serif;color:var(--ouro);display:block;-webkit-mask:linear-gradient(90deg,#000 35%,#0006 100%);mask:linear-gradient(90deg,#000 35%,#0006 100%);width:max-content;padding-right:.1em}
+.queda li.fim span{margin-top:16px}
+.hist .tx{margin-top:40px;display:grid;gap:16px}
+.hist .tx p:last-child{color:var(--creme);font-size:var(--m);line-height:1.4;font-weight:600;letter-spacing:-.012em;margin-top:8px}
+@media(min-width:860px){.hist{padding:150px 0 140px}.hist .w{display:grid;grid-template-columns:1fr 1fr;column-gap:110px;grid-template-rows:auto 1fr}.queda{grid-column:2;grid-row:1/3;margin:6px 0 0;padding-left:70px}.queda li{padding-bottom:38px}.queda .pto{bottom:282px;top:-260px;left:0}.queda li.fim{min-height:270px;font-size:64px;padding-left:60px}.queda .fio{width:176px;height:283px;left:-37px}.hist .tx{max-width:29em;margin-top:44px}}
+</style>
+<section class="hist"><div class="w">
+  <h2>O anúncio leva a culpa, mas o problema <em>começou antes.</em></h2>
+  <div class="queda"><i class="pto" aria-hidden="true"></i><ol aria-label="O que acontece quando o anúncio vem primeiro">
+    <li>O anúncio roda <span>e a pessoa clica.</span></li>
+    <li>Ela entra no perfil <span>e não entende o que tu vende nem como compra.</span></li>
+    <li>Mesmo assim, chama no WhatsApp <span>e pergunta o preço.</span></li>
+    <li class="fim"><img class="fio" src="img/fio.webp" alt="" loading="lazy" width="500" height="800">Tu responde o preço e <i>ela some</i> <span>O dinheiro do anúncio foi junto.</span></li>
+  </ol></div>
+  <div class="tx nev"><p>Quem tem loja pequena quer vender mais e não pode pagar caro. Aí contrata o mais barato, sem saber o que pedir nem o que cobrar.</p><p>Quando não vende, a culpa cai no anúncio. Só que ninguém tinha olhado o resto da loja.</p><p>A gente é agência e te diz isso na boa: se o nosso serviço não cabe no teu bolso agora, não corre pro mais barato. Aprende primeiro.</p></div>
+</div></section>
+
+<style>
+.calls{padding:76px 0 226px;position:relative}
+.calls h2 em,.fit h3 em{color:var(--ouroesc)}
+.calls .intro{margin-top:18px;color:var(--musgo);max-width:33em}
+.call{margin-top:56px;position:relative}
+.call h3{display:flex;align-items:center;gap:14px;font-size:clamp(29px,8vw,34px);letter-spacing:-.025em;line-height:1.05;font-weight:700}
+.call h3 img{flex:none;width:62px;height:62px;filter:drop-shadow(2px 5px 5px #0a261855);margin-left:-4px}
+.call h3 b{font:400 1.25em/1 Lora,serif;color:var(--ouroesc)}
+.call .abre{font-size:var(--m);line-height:1.38;font-weight:600;letter-spacing:-.012em;margin-top:22px;max-width:26em}
+.call .faz{margin-top:14px;color:var(--musgo);max-width:34em}
+.sai{margin-top:24px;max-width:34em}.sai b{display:block;margin-bottom:4px}
+.sai li{padding:9px 0;border-top:1px solid #0a261826;color:var(--musgo);line-height:1.42}
+.leg{font-size:14px;color:#44554a;margin-top:16px;line-height:1.45;position:relative;z-index:1}
+/* call 1: dois celulares */
+.palco1{position:relative;height:654px;margin:30px -22px 0}
+.cel{position:absolute;width:262px;border-radius:34px;background:#0b0f0c;padding:8px;box-shadow:0 2px 5px #0a261855,0 34px 50px -16px #0a261899,inset 0 0 0 1px #ffffff2b}
+.tela{background:#fff;border-radius:27px;overflow:hidden;font-size:13px;line-height:1.42;color:#15241b}
+.tela .topo{padding:16px 15px 0}.tela .l1{display:flex;align-items:center;gap:14px}
+.tela .av{width:62px;height:62px;border-radius:50%;flex:none;background:#d5d8d3}
+.tela .nm{font-weight:700;font-size:16px}
+.tela .bio{margin-top:10px}.tela .bio strong{font-weight:600}
+.tela .ac{display:flex;gap:6px;margin-top:11px}.tela .ac i{flex:1;font-style:normal;text-align:center;background:#eceeea;border-radius:7px;padding:6px 0;font-weight:600}
+.tela .dq{display:flex;gap:13px;margin-top:13px}.tela .dq i{font-style:normal;text-align:center;width:50px}
+.tela .dq svg{display:block;width:50px;height:50px;border-radius:50%;background:#0a2618;stroke:#dcae4e;fill:none;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;padding:13px;margin-bottom:4px;box-shadow:0 0 0 2px #fff,0 0 0 3px #c9b57a}
+.grd{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;margin-top:14px}.grd i{aspect-ratio:4/5;background:#e4e6e2 center/cover}
+.bom{right:18px;top:162px;z-index:2}.bom .av{background:url(img/capa.webp) 30% 20%/420%;display:grid;place-items:center;font:500 27px Lora,serif;color:#efd07f}
+.bom .ac i:first-child{background:#0a2618;color:#fff}
+.ruim{left:16px;top:8px;transform:rotate(-4deg);filter:grayscale(1);height:430px;overflow:hidden}.ruim .tela{color:#5d655f;height:100%}.ruim .dq i::before{content:"";display:block;width:50px;height:50px;border-radius:50%;background:#e9ebe8;margin-bottom:4px}
+.tag2{position:absolute;font-weight:700;font-size:15px;z-index:3}
+.c1 .leg{margin-top:38px;color:#33443a;text-wrap:balance}
+/* call 2: conversa */
+.zap{margin:34px -22px 0;padding:30px 22px 32px;background:#0a2618;color:var(--creme);position:relative}
+.zap .par+.par{margin-top:30px;padding-top:26px;border-top:1px solid #ffffff1f}
+.zap b.t{display:block;font-size:15px;margin-bottom:12px}
+.zap .f{display:flex;flex-direction:column;gap:8px}
+.zap .f p{max-width:80%;padding:11px 15px;border-radius:19px;font-size:var(--p);line-height:1.38;align-self:flex-start;background:#1d3c2c}
+.zap .f p.eu{align-self:flex-end;background:#ece7db;color:#0a2618}
+.zap .an p{opacity:.86}.zap .an p.st{opacity:1}
+.zap .f p.st{background:none;padding:4px 2px;font-size:15px;color:#e0a595}.zap .f p.st.ok{align-self:flex-end;color:var(--ouro);font-weight:600}
+.zap .leg{color:var(--nevoa)}
+/* call 3: anúncios */
+.ads{margin-top:32px;display:grid;gap:14px}
+.ads li{display:grid;grid-template-columns:112px 1fr;gap:18px;align-items:center}
+.ads img{width:112px;height:127px;object-fit:cover;border-radius:3px;box-shadow:0 2px 5px #0a261855,0 18px 24px -10px #0a261880}
+.ads b{display:block;font-size:var(--m);letter-spacing:-.015em;line-height:1.15;margin-top:7px}
+.ads span{color:var(--musgo);font-size:15px;line-height:1.4;display:block}
+.ads strong{display:block;font-weight:600;line-height:1.3}
+.ads li:last-child img{filter:grayscale(.7)}
+@media(max-width:859px){.c2,.c3{display:flex;flex-direction:column}.c2>div,.c3 .cols,.c3 .cols>div:first-child{display:contents}.c2 h3,.c3 h3{order:0}.call .abre{order:1}.call .faz{order:2}.c2 figure,.c3 figure{order:3}.c2 .sai,.c3 .sai{order:4}}
+@media(min-width:860px) and (max-width:1199px){.call h3{font-size:36px!important}.call h3 img{width:64px!important;height:64px!important}.c2{margin-inline:0!important;padding:56px 40px!important;column-gap:50px!important}.video .cap{font-size:21px!important}.c1{column-gap:30px!important}.ruim{left:-6px!important}.cel{width:270px!important}.palco1{height:600px!important}.preco .g{grid-template-columns:380px 1fr!important;gap:56px!important}.pend{width:380px!important}.gancho{margin-left:143px!important}}
+@media(min-width:860px){
+ .calls{padding:140px 0 260px}.call{margin-top:120px}.call h3{font-size:46px;gap:18px}.call h3 img{width:92px;height:92px}
+ .c1{display:grid;grid-template-columns:1fr 1.05fr;column-gap:70px;align-items:center}.palco1{height:640px;margin:0}.sai li{padding:11px 0!important}.cel{width:310px}.tela{font-size:15px}.bom{right:0;top:60px}.ruim{left:-20px;top:0;height:520px}.c1 .leg{margin-top:20px!important}.ads{grid-template-columns:repeat(3,1fr);gap:30px;margin-top:54px}
+ .ads li{grid-template-columns:1fr;gap:18px}.ads img{width:100%;height:auto;aspect-ratio:300/340}
+ .c2{margin-inline:-40px;padding:76px 70px;background:#0a2618;color:var(--creme);display:grid;grid-template-columns:.85fr 1.15fr;column-gap:80px;align-items:center;border-radius:3px;box-shadow:0 2px 5px #0a261855,0 50px 70px -30px #0a2618aa}
+ .c2 .faz,.c2 .sai li{color:var(--nevoa)}.c2 .sai li{border-color:#ffffff24}.c2 h3 b{color:var(--ouro)}.zap{margin:0;padding:0;background:none}
+ .c3 .cols{display:grid;grid-template-columns:1fr 1fr;column-gap:70px}.c3 .sai{margin-top:22px}
+}
+</style>
+<section class="calls graos" id="calls"><div class="w">
+  <h2>Três calls, <em>nessa ordem.</em></h2>
+  <p class="intro">Cada uma deixa a loja pronta pra próxima. O anúncio fica por último porque aí ele traz gente pra um lugar que já sabe vender.</p>
+
+  <article class="call c1">
+    <div><h3><img src="img/botao1.webp" alt="" width="320" height="320" loading="lazy"><b>1</b> Posicionamento</h3>
+      <p class="abre">Quem entra no teu perfil entende na hora o que tu vende e como compra.</p>
+      <p class="faz">Antes da call, tu responde um formulário. A bio e os ícones dos destaques eu já levo prontos, pra gente não perder tempo. O resto a gente monta junto, olhando 3 concorrentes teus.</p>
+      <div class="sai"><b>Tu sai com</b><ul><li>Bio e ícones dos destaques</li><li>O que gravar nos destaques</li><li>3 posts fixados planejados, já com a legenda</li><li>5 vídeos de referência e um cronograma de conteúdo</li></ul></div></div>
+    <figure><div class="palco1">
+      <div class="cel ruim"><div class="tela"><div class="topo"><div class="l1"><div class="av"></div><div class="nm">tualoja</div></div><p class="bio">Moda feminina<br>Enviamos pra todo o Brasil<br>Chama no direct</p><div class="ac"><i>Seguir</i><i>Mensagem</i></div><div class="dq"><i>Looks</i><i>Fotos</i><i>Dicas</i></div></div><div class="grd"><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div>
+      <div class="cel bom"><div class="tela"><div class="topo"><div class="l1"><div class="av">T</div><div class="nm">tualoja</div></div><p class="bio"><strong>Moda fitness, do P ao GG</strong><br>Atacado a partir de 6 peças<br>Pede pelo catálogo, no link</p><div class="ac"><i>Seguir</i><i>Mensagem</i></div>
+        <div class="dq"><i><svg viewBox="0 0 24 24"><path d="M12.6 3H20a1 1 0 0 1 1 1v7.4L11.5 21 3 12.500z"/><circle cx="16.500" cy="7.500" r="1.300"/></svg>Preço</i><i><svg viewBox="0 0 24 24"><path d="M3 7.500 12 3l9 4.500v9L12 21l-9-4.500zM3 7.500l9 4.500 9-4.500M12 12v9"/></svg>Envio</i><i><svg viewBox="0 0 24 24"><path d="M4 9h13l-3.500-3.500M20 15H7l3.500 3.500"/></svg>Troca</i></div></div>
+        <div class="grd"><i style="background-image:url(img/busto.webp)"></i><i style="background-image:url(img/camiseta.webp)"></i><i style="background-image:url(img/arara.webp)"></i><i style="background-image:url(img/tamanho.webp)"></i><i style="background-image:url(img/mini2.webp)"></i><i style="background-image:url(img/pilha.webp)"></i></div></div></div>
+      </div><figcaption class="leg">Perfil de exemplo. Atrás, o antes. Na frente, o depois: o que vende, pra quem e como pedir.</figcaption></figure>
+  </article>
+
+  <article class="call c2">
+    <div><h3><img src="img/botao2.webp" alt="" width="320" height="320" loading="lazy"><b>2</b> Comercial</h3>
+      <p class="abre">Quando perguntarem o preço, tu vai saber o que responder pra conversa não morrer ali.</p>
+      <p class="faz">A gente monta o caminho da tua conversa, do primeiro oi até o pedido, usando o catálogo pra conduzir.</p>
+      <div class="sai"><b>Tu sai sabendo</b><ul><li>O que falar logo depois do preço</li><li>Usar o catálogo pra levar até o pedido</li><li>Chamar de volta quem parou de responder</li></ul></div></div>
+    <figure class="zap" id="zap">
+      <div class="par an"><b class="t">Antes</b><div class="f"><p>Qual o preço?</p><p class="eu">R$&nbsp;45</p><p class="st">Visualizou e não respondeu</p></div></div>
+      <div class="par de"><b class="t">Depois</b><div class="f"><p>Qual o preço?</p><p class="eu">No atacado sai R$&nbsp;45. É pra revender ou pra uso próprio?</p><p>Pra minha loja</p><p class="eu">Boa. Te mando o catálogo com a grade. Tu vende mais P e M ou vai até o GG?</p><p class="st ok">A conversa continua</p></div></div>
+      <figcaption class="leg">Exemplo de loja de atacado. No varejo, a gente monta com as perguntas dos teus clientes.</figcaption>
+    </figure>
+  </article>
+
+  <article class="call c3">
+    <h3><img src="img/botao3.webp" alt="" width="320" height="320" loading="lazy"><b>3</b> Tráfego</h3>
+    <div class="cols"><div><p class="abre">Tu coloca pouco dinheiro no anúncio e sabe pra onde ele foi.</p>
+      <p class="faz">Com a tela aberta, a gente monta as campanhas básicas que uma loja menor precisa: a que leva gente pro perfil e a que traz conversa no WhatsApp.</p></div>
+      <div class="sai"><b>Tu sai sabendo</b><ul><li>Montar as duas campanhas sem depender de ninguém</li><li>Que tipo de vídeo gravar pro anúncio, com exemplos pra tu seguir</li><li>A hora de pausar e a hora de pôr mais verba</li></ul></div></div>
+    <figure><ul class="ads" aria-label="Teus anúncios, lidos por ti">
+      <li><img src="img/busto.webp" alt="" width="600" height="680" loading="lazy"><div><strong>Vídeo com a peça no corpo</strong><span>Muita gente chama</span><b style="color:#1c6b3f">Põe mais verba</b></div></li>
+      <li><img src="img/mini2.webp" alt="" width="300" height="340" loading="lazy"><div><strong>Vídeo do pacote saindo</strong><span>Chama um pouco</span><b style="color:#6f5a17">Deixa rodar</b></div></li>
+      <li><img src="img/mini3.webp" alt="" width="300" height="340" loading="lazy"><div><strong>Foto só com texto e preço</strong><span>Quase ninguém chama</span><b style="color:#8a3324">Pausa</b></div></li>
+    </ul><figcaption class="leg">Exemplo de leitura. Na call, a gente faz com os teus.</figcaption></figure>
+  </article>
+</div></section>
+
+<style>
+.preco{display:flow-root;position:relative;padding:0 0 76px;background:#031b11;isolation:isolate}
+.preco>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-1}
+.preco::after{content:"";position:absolute;inset:auto 0 0;height:46%;z-index:-1;background:linear-gradient(0deg,#031b11 25%,#031b1100)}
+.pend{position:relative;width:min(100%,400px);margin:-150px auto 0;transform-origin:50% 0;filter:drop-shadow(3px 5px 4px #0007) drop-shadow(12px 30px 26px #000a)}
+.pend>img{width:100%;height:auto}
+.gancho{position:absolute;width:74px;height:74px;left:50%;top:-36px;margin-left:-37px;z-index:2;filter:drop-shadow(2px 5px 5px #0a261866)}
+.pend .in{position:absolute;left:11.500%;right:11.500%;top:31.500%;bottom:4.600%;color:var(--mata);display:flex;flex-direction:column;text-align:center}
+.pend h2{font-size:clamp(19px,5.6vw,24px);line-height:1.15;letter-spacing:-.02em}
+.pend .v{font:500 clamp(96px,29vw,122px)/.92 Lora,serif;letter-spacing:-.055em;margin:12px 0 10px -.03em;font-variant-numeric:lining-nums}
+.pend .v small{font-size:.26em;vertical-align:1.95em;letter-spacing:0;margin-right:.12em}
+.pend .fp{font-weight:600;font-size:15px;line-height:1.4}
+.pend ul{margin:auto 0;text-align:left}
+.pend li{padding:7px 0;border-top:1px solid #0a26182b;line-height:1.3;font-size:15px}.pend li b{display:block;font-size:var(--p)}.pend li span{color:var(--musgo)}
+.pend .bt{background:var(--mata);color:#f3d68c;box-shadow:inset 0 1px 0 #ffffff26,0 2px 4px #0a261855;min-height:56px;font-size:18px;padding:10px}
+.balanca{animation:bal 2.4s cubic-bezier(.37,0,.63,1)}
+@keyframes bal{0%,100%{transform:none}18%{transform:rotate(-3.4deg)}42%{transform:rotate(2.1deg)}64%{transform:rotate(-1.1deg)}82%{transform:rotate(.5deg)}}
+@media(orientation:landscape) and (max-height:500px){.video.on{aspect-ratio:auto;height:92svh}.video.on video{object-fit:contain}}
+@media(max-width:340px){.video:not(.on){aspect-ratio:1}.video .play{top:28%;width:56px;height:56px;margin:-28px}.pend{margin-inline:-10px;width:auto}.bom{right:6px!important}.cel{width:248px!important}}
+@media(max-width:375px){.pend li{padding:4px 0!important}.pend .v{margin:6px 0 4px -.03em!important}}
+.bonus{margin:56px auto 0;max-width:400px}
+.bonus h3{text-wrap:balance;font-size:var(--h);letter-spacing:-.028em;line-height:1.06}.bonus h3 em{display:block;font:italic 400 1.2em/1.05 Lora,serif;color:var(--ouro)}
+.bonus ul{margin-top:24px}.bonus li{display:grid;grid-template-columns:46px 1fr;gap:16px;padding:17px 0;border-top:1px solid #ffffff24}
+.bonus svg{width:46px;height:46px;padding:11px;border-radius:50%;background:#04130c;box-shadow:0 0 0 1px #dcae4e99,0 6px 12px #0006;stroke:var(--ouro);fill:none;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.bonus b{display:block;font-size:19px;line-height:1.25;letter-spacing:-.01em}.bonus span{display:block;color:#cbd6cc;margin-top:4px;line-height:1.45;font-size:var(--p)}
+.depois{margin:52px auto 0;max-width:400px}
+.depois h3{font-size:var(--m);letter-spacing:-.015em}
+.depois ol{counter-reset:p;margin-top:18px;display:grid;gap:16px}
+.depois li{counter-increment:p;display:grid;grid-template-columns:38px 1fr;line-height:1.5}
+.depois li::before{content:counter(p);font:400 28px/1.05 Lora,serif;color:var(--ouro)}
+@media(min-width:860px){.preco{padding-bottom:130px}.preco .g{display:grid;grid-template-columns:440px 1fr;gap:120px}.pend{width:440px;margin:-200px 0 0}.gancho{left:22px;margin-left:173px;top:-246px;width:94px;height:94px}.pend h2{font-size:27px}.pend .v{font-size:142px}.pend .fp{font-size:17px}.lado{padding-top:90px}.bonus{margin:0;max-width:500px}.bonus h3{font-size:46px}.bonus b{font-size:22px}.depois{margin:64px 0 0;max-width:500px}.depois h3{font-size:28px;line-height:1.1;letter-spacing:-.02em}.depois ol{gap:18px;margin-top:22px}.depois li::before{font-size:32px}}
+</style>
+<section class="preco" id="preco"><img src="img/preco.webp" alt="" width="1500" height="1125" loading="lazy">
+<div class="w g"><img class="gancho" src="img/botao1.webp" alt="" width="320" height="320" loading="lazy">
+  <div class="pend" id="pend"><img src="img/etiqueta.webp" alt="" width="900" height="1955" loading="lazy">
+    <div class="in">
+      <h2>Consultoria em 3 calls, com a tua loja na tela</h2>
+      <p class="v"><small>R$</small>497</p>
+      <p class="fp">No Pix ou em até 3x sem juros.<br>Fechando agora, com 3 bônus.</p>
+      <ul><li><b>Posicionamento</b><span>perfil pronto pra vender</span></li><li><b>Comercial</b><span>conversa que leva até o pedido</span></li><li><b>Tráfego</b><span>anúncio na tua mão</span></li></ul>
+      <a class="bt" data-cta href="https://wa.me/5545999061907?text=Quero%20garantir%20minha%20vaga%20na%20consultoria%20com%20os%20B%C3%94NUS!">Quero minhas 3 calls</a>
+    </div>
+  </div>
+  <div class="lado"><div class="bonus"><h3>Fechando agora, tu leva <em>3 bônus</em></h3><ul>
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.500"/><path d="M10 9.200v5.600l4.800-2.800z"/></svg><div><b>3 vídeos editados pros teus anúncios</b><span>Tu grava, a gente edita.</span></div></li>
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.500" cy="10.500" r="6.500"/><path d="m15.500 15.500 5 5"/></svg><div><b>Minerar bons conteúdos</b><span>Tu aprende a achar o que já funciona e replicar na tua loja.</span></div></li>
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.600 3H20a1 1 0 0 1 1 1v7.400L11.500 21 3 12.500z"/><circle cx="16.500" cy="7.500" r="1.300"/></svg><div><b>R$&nbsp;497 de desconto na assessoria</b><span>Se tu contratar em até 90 dias, os R$&nbsp;497 viram desconto na primeira mensalidade.</span></div></li>
+  </ul></div>
+  <div class="depois"><h3>O que acontece depois que tu clica</h3><ol><li>O botão abre a nossa conversa no WhatsApp com a mensagem “Quero garantir minha vaga na consultoria com os BÔNUS!” já escrita. É só enviar, tirar a dúvida que tiver e fazer o pagamento.</li><li>Recebe um formulário rápido sobre a tua loja.</li><li>A gente marca a primeira call, num horário que encaixe na tua semana.</li></ol></div></div>
+</div></section>
+
+<style>
+.quem{padding:92px 0 72px}
+.quem .foto{margin:28px -22px 0}.quem .foto img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.quem .tx{margin-top:24px;display:grid;gap:16px}
+.quem .tx p:first-child{font-size:var(--m);line-height:1.4;font-weight:600;letter-spacing:-.012em}
+@media(min-width:860px){.quem{padding:150px 0}.quem .w{display:grid;grid-template-columns:1.05fr .95fr;column-gap:110px}.quem h2,.quem .tx{grid-column:1}.quem .tx{margin-top:36px;align-content:start}.quem .foto{grid-column:2;grid-row:1/4;margin:0}.quem .foto img{border-radius:3px}.quem:not(.cf) .w{align-items:start}.quem:not(.cf) .tx{grid-column:2;grid-row:1;margin:8px 0 0}}
+</style>
+<section class="quem" id="quem"><div class="w">
+  <h2>Quem vai estar <em>contigo na call</em></h2>
+  <div class="tx nev"><p style="color:var(--creme)">Eu sou o Leonardo, fundador da Vesto. Trabalho só com moda desde 2021, e mais de 150 marcas já passaram pela agência.</p>
+  <p>Nas calls eu te ensino o que a gente faz lá dentro, no tamanho que cabe na tua loja hoje. E quando chegar a hora de contratar alguém, tu vai saber exatamente o que cobrar.</p></div>
+</div></section>
+
+<style>
+.mar{position:relative;isolation:isolate;overflow:hidden;padding:64px 0 74px;background:#031b11}
+.mar>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.mar::before{content:"";position:absolute;inset:0;z-index:-1;background:#02140c55}
+.mar p{font-size:var(--m);font-weight:600;letter-spacing:-.012em;line-height:1.35}
+.mar ul{margin-top:26px;display:grid;gap:12px;justify-items:start}
+.mar li{width:min(100%,300px);aspect-ratio:900/250;background:url(img/rotulo.webp) center/100% 100%;display:grid;place-items:center;color:var(--mata);font:500 24px/1 Lora,serif;letter-spacing:-.02em;filter:drop-shadow(1px 2px 2px #0008) drop-shadow(6px 14px 12px #0008);padding-top:2px}
+.mar li:nth-child(1){transform:rotate(-1.2deg)}.mar li:nth-child(2){justify-self:end;transform:rotate(1.4deg)}.mar li:nth-child(3){margin-left:10px;transform:rotate(-.5deg)}.mar li:nth-child(4){justify-self:end;margin-right:8px;transform:rotate(-1.6deg)}.mar li:nth-child(5){transform:rotate(1deg)}
+@media(min-width:860px){.mar{padding:110px 0 130px}.mar ul{display:flex;flex-wrap:wrap;justify-content:center;gap:26px 34px;margin-top:50px}.mar li{width:324px;margin:0!important;font-size:27px}.mar p{text-align:center;font-size:30px}}
+</style>
+<section class="mar"><img src="img/preco.webp" alt="" loading="lazy" width="1500" height="1125"><div class="w"><p>Algumas marcas que a agência já atendeu</p><ul><li>Garota Bella Fitness</li><li>Zanttier</li><li>Amarê Moda Praia</li><li>WJ Fashion</li><li>WK</li></ul></div></section>
+
+<style>
+.fit{padding:64px 0 66px;position:relative}
+.fit h3{font-size:var(--h);letter-spacing:-.028em;line-height:1.06}
+.fit li{padding:15px 0;border-top:1px solid #0a261830;line-height:1.42}.fit ul{margin-top:20px}
+.fit .sim li{font-weight:600;font-size:19px;letter-spacing:-.008em}
+.fit .nao{margin-top:52px;color:#44554a}.fit .nao h3{font-size:var(--m);letter-spacing:-.015em}.fit .nao ul{margin-top:12px}
+@media(min-width:860px){.fit{padding:120px 0}.fit .w{display:grid;grid-template-columns:1.25fr .75fr;gap:110px}.fit .nao{margin:0;padding-top:22px}.fit .sim li{font-size:24px}}
+</style>
+<section class="fit graos"><div class="w">
+  <div class="sim"><h3>É pra ti se</h3><ul><li>Tu tem loja ou marca de moda, no atacado ou no varejo</li><li>Tá começando ou fatura até R$&nbsp;15&nbsp;mil por mês</li><li>Quer aprender e pôr a mão na massa</li></ul></div>
+  <div class="nao"><h3>Não é pra ti se</h3><ul><li>Tu quer alguém que faça tudo no teu lugar</li><li>Não vai ter tempo de aplicar entre uma call e outra</li></ul></div>
+</div></section>
+
+<style>
+.faq{padding:76px 0 60px}
+.faq .l{margin-top:28px}
+.faq details{border-top:1px solid #ffffff21}.faq details:last-child{border-bottom:1px solid #ffffff21}
+.faq summary{list-style:none;cursor:pointer;padding:19px 44px 19px 0;font-weight:600;font-size:19px;line-height:1.32;letter-spacing:-.01em;position:relative;touch-action:manipulation}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before,.faq summary::after{content:"";position:absolute;right:4px;top:31px;width:16px;height:2px;border-radius:2px;background:var(--nevoa);transition:transform .2s var(--sai)}
+.faq summary::after{transform:rotate(90deg)}.faq details[open] summary::after{transform:rotate(0)}
+.faq details p{padding:0 34px 24px 0;color:var(--nevoa);max-width:38em}
+.faq details[open] p{animation:abre .2s var(--sai)}@keyframes abre{from{opacity:0;transform:translateY(-6px)}}
+.faq a{color:var(--creme);text-underline-offset:3px}
+@media(min-width:860px){.faq{padding:140px 0}.faq .w{display:grid;grid-template-columns:.75fr 1.25fr;gap:90px}.faq .l{margin:0}.faq summary{font-size:22px;padding-block:24px}.faq summary::before,.faq summary::after{top:38px}}
+</style>
+<section class="faq"><div class="w"><h2>Antes que tu <em>pergunte</em></h2><div class="l">
+    <details open><summary>Já paguei tráfego e não deu certo. Por que agora seria diferente?</summary><p>Porque a gente não começa pelo anúncio. Primeiro vem o teu perfil e a tua conversa no WhatsApp, que é onde a venda costuma travar. E tu aprende a ler o anúncio, sem depender da palavra de ninguém.</p></details>
+    <details><summary>Vocês vão rodar o anúncio pra mim?</summary><p>Não. Eu te ensino a rodar e tu fica com o controle da conta e do dinheiro.</p></details>
+    <details><summary>Vocês gravam os vídeos pra mim?</summary><p>Não. Quem grava é tu, na tua loja. Na call eu te mostro o que gravar e como, e a gente edita 3 vídeos pros teus anúncios.</p></details>
+    <details><summary>A verba do anúncio tá nos R$&nbsp;497?</summary><p>Não. A verba vai direto pra Meta (dona do Instagram e do Facebook), e é tu que decide quanto colocar.</p></details>
+    <details><summary>Preciso entender de anúncio?</summary><p>Não. A gente começa do zero, com a tua tela aberta.</p></details>
+    <details><summary>Vou vender mais com certeza?</summary><p>Eu não prometo número. O resultado depende do teu produto e de tu colocar em prática o que a gente combinar em cada call.</p></details>
+    <details><summary>Como são as calls?</summary><p>É uma chamada de vídeo, só tu e eu, com a tua loja aberta na tela. A gente faz as coisas na hora, e tu pergunta o que quiser.</p></details>
+    <details><summary>De onde vocês são?</summary><p>De Santa Catarina, e o atendimento é todo online, pra qualquer lugar do Brasil. O nosso WhatsApp tem DDD 45 e é o mesmo que está no Instagram <a href="https://www.instagram.com/vesto_co/">@vesto_co</a>, se tu quiser conferir.</p></details>
+</div></div></section>
+
+<style>
+.fecho{position:relative;isolation:isolate;padding:190px 0 130px;text-align:center;overflow:hidden;background:#031b11}
+.fecho>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:40% 0;z-index:-2}
+.fecho::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#031b11 4%,#031b1166 45%,#031b1100 75%)}
+.fecho h2{font-size:var(--g);text-shadow:0 1px 22px #031b11}
+.fecho .bt{max-width:400px;margin:36px auto 0}
+footer{padding:0 22px 118px;text-align:center;font-size:15px;color:var(--nevoa);background:#031b11}
+.fixo{position:fixed;inset:auto 0 0;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:#04130c;box-shadow:inset 0 1px 0 #ffffff1c;display:flex;gap:14px;align-items:center;transform:translateY(110%);visibility:hidden;transition:transform .22s var(--sai),visibility .22s;z-index:9}
+.fixo.on{transform:none;visibility:visible}
+.fixo b{font:500 26px/1 Lora,serif;white-space:nowrap}.fixo .bt{flex:1;min-height:50px;font-size:17px;padding:8px 14px;box-shadow:inset 0 1px 0 #fff3c9aa,inset 0 -1px 0 #7a551588}
+@media(min-width:860px){.fixo{display:none}.fecho{padding:270px 0 170px}footer{padding-bottom:50px}}
+/* abertura */
+@media(prefers-reduced-motion:no-preference){
+ .hero>picture img{animation:assenta 1.100s var(--pouso) both}@keyframes assenta{from{transform:scale(1.070)}}
+ .hero h1{animation:sobe .700s var(--pouso) both .050s}.hero .v{animation:sobe .800s var(--pouso) both .150s}@keyframes sobe{from{opacity:0;transform:translateY(16px)}}
+ .espera .f p{opacity:0}
+ .fala .f p{animation:bolha .280s var(--sai) both}.fala .f p:nth-child(2){animation-delay:.350s}.fala .f p:nth-child(3){animation-delay:.800s}.fala .f p:nth-child(4){animation-delay:1.200s}.fala .f p:nth-child(5){animation-delay:1.700s}@keyframes bolha{from{opacity:0;transform:translateY(8px) scale(.970)}}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.010s!important;transition-duration:.010s!important}}
+</style>
+<section class="fecho"><img src="img/fecho.webp" alt="" width="1800" height="1012" loading="lazy"><div class="w">
+  <h2>Arruma a casa primeiro. <em>Depois anuncia.</em></h2>
+  <a class="bt" data-cta href="https://wa.me/5545999061907?text=Quero%20garantir%20minha%20vaga%20na%20consultoria%20com%20os%20B%C3%94NUS!">Quero minhas 3 calls</a>
+  <p class="sob">R$&nbsp;497 no Pix ou em até 3x sem juros, com os 3 bônus. Sem mensalidade.</p>
+</div></section>
+<footer><div class="marca" style="margin-bottom:10px">VESTO<small>co.</small></div>Só moda, desde 2021</footer>
+
+<div class="fixo" id="fixo"><a class="bt" data-cta href="https://wa.me/5545999061907?text=Quero%20garantir%20minha%20vaga%20na%20consultoria%20com%20os%20B%C3%94NUS!">Quero garantir minha vaga!</a></div>
+
+<script>{
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+if(VESTO.LINK_BOTAO)$$('[data-cta]').forEach(a=>a.href=VESTO.LINK_BOTAO);
+const v=$('#video');
+const troca=box=>{const h=v.offsetHeight;v.replaceWith(box);const f=box.offsetWidth*1.25;if(f-h>8){box.style.height=h+'px';box.style.aspectRatio='auto';box.offsetHeight;box.style.transition='height .32s cubic-bezier(.77,0,.175,1)';box.style.height=f+'px';box.addEventListener('transitionend',()=>box.removeAttribute('style'),{once:true});}};
+v.addEventListener('click',()=>{
+  const box=document.createElement('div');box.className='video on';
+  if(VESTO.VIDEO_MP4){const m=document.createElement('video');m.src=VESTO.VIDEO_MP4;m.controls=true;m.poster=VESTO.CAPA;m.playsInline=true;box.append(m);troca(box);m.play().catch(()=>{});}
+  else if(VESTO.VIDEO_EMBED){const f=document.createElement('iframe');f.src=VESTO.VIDEO_EMBED;f.allow='autoplay; fullscreen';f.title='Vídeo das 3 calls';box.append(f);troca(box);}
+  else $('#som').textContent='O vídeo entra aqui quando estiver pronto';
+});
+if(VESTO.FOTO_LEO){const d=document.createElement('div');d.className='foto';const i=new Image();i.src=VESTO.FOTO_LEO;i.alt='Leonardo, fundador da Vesto';d.append(i);$('#quem h2').after(d);$('#quem').classList.add('cf');}
+const vis=new Set(), fixo=$('#fixo');
+const ob=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?vis.add(e.target):vis.delete(e.target));fixo.classList.toggle('on',!vis.size&&scrollY>200)});
+$$('[data-cta],.v,.pend').filter(a=>!fixo.contains(a)&&(a.closest('.pend')!==a.parentNode.parentNode||1)).forEach(a=>ob.observe(a));
+const uma=(el,cl,t)=>{const o=new IntersectionObserver(e=>{if(e.some(x=>x.isIntersecting)){el.classList.add(cl);o.disconnect()}},{threshold:t});o.observe(el)};
+uma($('#pend'),'balanca',.3);const de=$('#zap .de');if(!matchMedia('(prefers-reduced-motion:reduce)').matches&&de.getBoundingClientRect().top>innerHeight){de.classList.add('espera');const o=new IntersectionObserver(e=>{if(e.some(x=>x.isIntersecting)){de.classList.remove('espera');de.classList.add('fala');o.disconnect()}},{threshold:.2});o.observe(de)}
+}</script>
+</body></html>

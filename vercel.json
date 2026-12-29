@@ -1,0 +1,7 @@
+{
+  "cleanUrls": true,
+  "headers": [
+    { "source": "/(img|fontes)/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=2592000" }] },
+    { "source": "/vsl.mp4", "headers": [{ "key": "Cache-Control", "value": "public, max-age=86400" }] }
+  ]
+}
